@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@clerk/clerk-react": "^5.35.3",
+    "@tailwindcss/postcss": "^4.1.11",
+    "qrcode.react": "^4.2.0",
+    "react-qr-code": "^2.0.18"
+  },
+  "name": "finalproject",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
